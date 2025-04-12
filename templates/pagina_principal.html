@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanceTrack - Página Inicial</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style_principal.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FinanceTrack</h1>
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for('adicionar_receita') }}">Adicionar Receita</a></li>
+                    <li><a href="{{ url_for('adicionar_despesa') }}">Adicionar Despesa</a></li>
+                    <li><a href="{{ url_for('ver_saldo') }}">Saldo Atual</a></li>
+                    <li><a href="{{ url_for('gerar_graficos') }}">Gráficos</a></li>
+                    <li><a href="{{ url_for('logout') }}">Sair</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="saldo-principal">
+                <h2>Saldo Atual</h2>
+                <div class="saldo-valor">R$ {{ saldo|float|round(2) }}</div>
+            </section>
+
+            <section class="acoes-principais">
+                <h2>Ações Rápidas</h2>
+                <div class="botoes-principais">
+                    <a href="{{ url_for('adicionar_receita') }}" class="botao receita">Adicionar Receita</a>
+                    <a href="{{ url_for('adicionar_despesa') }}" class="botao despesa">Adicionar Despesa</a>
+                    <a href="{{ url_for('gerar_graficos') }}" class="botao graficos">Ver Gráficos</a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 FinanceTrack</p>
+        </footer>
+    </div>
+</body>
+</html>

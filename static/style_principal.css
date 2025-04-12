@@ -1,0 +1,233 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e0f2f7; /* Azul bem claro */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff; /* Branco */
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 2em;
+    width: 90%;
+    max-width: 960px;
+    margin: 2em;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1.5em;
+    border-bottom: 1px solid #cfd8dc; /* Cinza claro */
+}
+
+header h1 {
+    color: #263238; /* Um tom de cinza mais escuro para o título */
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 1.5em;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #546e7a; /* Outro tom de cinza */
+    font-weight: 500;
+}
+
+main {
+    padding: 2em 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.saldo-principal {
+    background-color: #f0f8ff; /* Um azul bem claro diferente */
+    padding: 2em;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.saldo-principal h2 {
+    color: #2e8b57; /* Verde para destacar o saldo */
+    margin-top: 0;
+}
+
+.saldo-principal .saldo-valor {
+    font-size: 2.5em;
+    color: #2e8b57;
+    font-weight: bold;
+    margin-top: 0.5em;
+}
+
+.acoes-principais h2 {
+    color: #37474f;
+    border-bottom: 1px solid #cfd8dc;
+    padding-bottom: 0.5em;
+    margin-bottom: 1em;
+}
+
+.botoes-principais {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+}
+
+.botoes-principais a {
+    display: inline-block;
+    padding: 1em 1.5em;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    flex-grow: 1;
+    max-width: 150px; /* Limitar a largura dos botões */
+}
+
+.saldo {
+    background-color: #eceff1; /* Cinza claro */
+    padding: 1.5em;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.saldo h2 {
+    color: #37474f;
+    margin-top: 0;
+}
+
+.saldo-valor {
+    font-size: 2em;
+    color: #1976d2; /* Um tom de azul mais forte para o saldo */
+    font-weight: bold;
+    margin-top: 0.5em;
+}
+
+.acoes h2, .ultimas-transacoes h2, .adicionar-transacao h2, .graficos-page h2 {
+    color: #37474f;
+    border-bottom: 1px solid #cfd8dc;
+    padding-bottom: 0.5em;
+    margin-bottom: 1em;
+}
+
+.botoes-rapidos {
+    display: flex;
+    gap: 1em;
+}
+
+.botao {
+    display: inline-block;
+    padding: 1em 1.5em;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.receita {
+    background-color: #4caf50; /* Verde para receitas */
+}
+
+.despesa {
+    background-color: #f44336; /* Vermelho para despesas */
+}
+
+.graficos {
+    background-color: #2196f3; /* Azul para gráficos */
+}
+
+.ultimas-transacoes .transacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.transacao {
+    background-color: #f5f5f5; /* Um tom de cinza bem claro */
+    padding: 0.8em;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.transacao.receita span {
+    color: #4caf50;
+    font-weight: bold;
+}
+
+.transacao.despesa span {
+    color: #f44336;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding-top: 1.5em;
+    color: #78909c; /* Um tom de cinza mais suave para o rodapé */
+    border-top: 1px solid #cfd8dc;
+}
+
+/* Estilos para formulários */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1em;
+}
+
+.form-group label {
+    margin-bottom: 0.5em;
+    color: #37474f;
+    font-weight: bold;
+}
+
+.form-group input[type="number"],
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea,
+.form-group select {
+    padding: 0.8em;
+    border: 1px solid #cfd8dc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 1em;
+}
+
+.form-group textarea {
+    resize: vertical; /* Permite redimensionar verticalmente */
+}
+
+/* Estilos para a página de gráficos */
+.grafico-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    align-items: center;
+}
+
+.grafico {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}

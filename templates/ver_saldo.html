@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanceTrack - Saldo Atual</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style_principal.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FinanceTrack</h1>
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for('pagina_principal') }}">Página Inicial</a></li>
+                    <li><a href="{{ url_for('adicionar_receita') }}">Adicionar Receita</a></li>
+                    <li><a href="{{ url_for('adicionar_despesa') }}">Adicionar Despesa</a></li>
+                    <li><a href="{{ url_for('gerar_graficos') }}">Gráficos</a></li>
+                    <li><a href="{{ url_for('logout') }}">Sair</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="saldo">
+                <h2>Seu Saldo Atual</h2>
+                <div class="saldo-valor">R$ {{ saldo|float|round(2) }}</div>
+                <p><a href="{{ url_for('pagina_principal') }}">Voltar para a página inicial</a></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 FinanceTrack</p>
+        </footer>
+    </div>
+</body>
+</html>
