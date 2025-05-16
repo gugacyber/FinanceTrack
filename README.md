@@ -1,39 +1,37 @@
-# FinanceTrack - Seu Gerenciador de Finanças Pessoal Simplificado
+# FinanceTrack - Your Simplified Personal Finance Manager
 
-## Visão Geral
+## Overview
 
-O FinanceTrack é uma aplicação web simples e intuitiva para ajudar você a gerenciar suas finanças pessoais. Com ele, você pode registrar suas receitas e despesas, visualizar seu saldo atual e obter insights rápidos sobre a distribuição dos seus gastos através de gráficos. O objetivo é fornecer uma ferramenta acessível para acompanhar sua saúde financeira de forma clara e organizada.
+FinanceTrack is a simple and intuitive web application designed to help you manage your personal finances. With it, you can record your income and expenses, view your current balance, and gain quick insights into your spending distribution through charts. The goal is to provide an accessible tool to track your financial health in a clear and organized manner.
 
-## Funcionalidades Principais
+## Key Features
 
-* **Login e Autenticação:** Sistema básico de login para proteger seus dados (credenciais de teste: `teste@email.com` / `senha123`).
-* **Adicionar Receitas:** Registre suas fontes de renda, como salário, freelancers, etc., com valor, categoria, data e descrição.
-* **Adicionar Despesas:** Acompanhe seus gastos em diversas categorias, como alimentação, transporte, lazer, etc., com valor, categoria, data e descrição.
-* **Visualizar Saldo Atual:** Veja um resumo do seu saldo, calculado automaticamente com base nas receitas e despesas registradas.
-* **Gráficos:**
-    * **Distribuição de Receitas por Categoria:** Gráfico de pizza mostrando a proporção de cada categoria nas suas receitas totais.
-    * **Distribuição de Despesas por Categoria:** Gráfico de pizza ilustrando como suas despesas estão distribuídas entre as diferentes categorias.
-    * **Evolução do Saldo Mensal (Opcional):** Gráfico de linha mostrando a tendência do seu saldo ao longo do tempo.
-* **Filtros por Mês e Ano (Opcional):** Aplique filtros para analisar seus dados financeiros em períodos específicos.
-* **Visualização das Últimas Transações:** Uma visão rápida das suas atividades financeiras mais recentes diretamente na página principal.
+* **Login and Authentication:** Basic login system to protect your data (test credentials: `teste@email.com` / `senha123`).
+* **Add Income:** Record your income sources, such as salary, freelance work, etc., with amount, category, date, and description.
+* **Add Expenses:** Track your expenses across various categories, such as food, transportation, leisure, etc., with amount, category, date, and description.
+* **View Current Balance:** See a summary of your balance, automatically calculated based on recorded income and expenses.
+* **Charts:**
+    * **Income Distribution by Category:** Pie chart showing the proportion of each category in your total income.
+    * **Expense Distribution by Category:** Pie chart illustrating how your expenses are distributed among different categories.
+    * **Monthly Balance Evolution (Optional):** Line chart showing the trend of your balance over time.
+* **Filters by Month and Year (Optional):** Apply filters to analyze your financial data for specific periods.
+* **View Latest Transactions:** A quick overview of your most recent financial activities directly on the main page.
 
-## Como Usar
+## How to Use
 
-1.  **Pré-requisitos:** Certifique-se de ter o Python instalado no seu sistema, juntamente com as bibliotecas Flask, pandas e matplotlib. Você pode instalá-las usando o pip:
+1.  **Prerequisites:** Ensure you have Python installed on your system, along with the Flask, pandas, and matplotlib libraries. You can install them using pip:
     ```bash
     pip install Flask pandas matplotlib
     ```
-2.  **Executar a Aplicação:** Navegue até o diretório do projeto no seu terminal (Git Bash, CMD, etc.) e execute o arquivo `main.py`:
+2.  **Run the Application:** Navigate to the project directory in your terminal (Git Bash, CMD, etc.) and run the `main.py` file:
     ```bash
     python main.py
     ```
-3.  **Acessar no Navegador:** Abra seu navegador da web e acesse o endereço `http://127.0.0.1:5000/`.
-4.  **Login:** Utilize as credenciais de teste:
+3.  **Access in Browser:** Open your web browser and go to the address `http://127.0.0.1:5000/`.
+4.  **Login:** Use the test credentials:
     * **Email:** `teste@email.com`
-    * **Senha:** `senha123`
-5.  **Navegação:** Use os links na barra de navegação para acessar as diferentes seções do aplicativo.
-6.  **Registro de Transações:** Nas páginas "Adicionar Receita" e "Adicionar Despesa", preencha os formulários com os detalhes da transação e clique em "Salvar".
-7.  **Visualização:** Consulte seu saldo na página "Saldo Atual" e veja os gráficos na página "Gráficos". Se implementado, use os filtros para analisar períodos específicos. As últimas transações são exibidas na página principal.
-8.  **Logout:** Clique em "Sair" para encerrar a sessão.
-
-## Estrutura do Projeto
+    * **Password:** `senha123`
+5.  **Navigation:** Use the links in the navigation bar to access the different sections of the application.
+6.  **Record Transactions:** On the "Add Income" and "Add Expense" pages, fill out the forms with the transaction details and click "Save".
+7.  **View:** Check your balance on the "Current Balance" page and view the charts on the "Charts" page. If implemented, use the filters to analyze specific periods. The latest transactions are displayed on the main page.
+8.  **Logout:** Click "Logout" to end the session.
