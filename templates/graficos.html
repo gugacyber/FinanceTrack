@@ -3,51 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FinanceTrack - Página Inicial</title>
+    <title>FinanceTrack - Gráficos</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style_principal.css') }}">
 </head>
 <body>
     <div class="container">
         <header>
             <h1>FinanceTrack</h1>
-            <nav>
+            <nav aria-label="Navegação principal">
                 <ul>
+                    <li><a href="{{ url_for('pagina_principal') }}">Página Inicial</a></li>
                     <li><a href="{{ url_for('adicionar_receita') }}">Adicionar Receita</a></li>
                     <li><a href="{{ url_for('adicionar_despesa') }}">Adicionar Despesa</a></li>
                     <li><a href="{{ url_for('ver_saldo') }}">Saldo Atual</a></li>
-                    <li><a href="{{ url_for('gerar_graficos') }}">Gráficos</a></li>
                     <li><a href="{{ url_for('logout') }}">Sair</a></li>
                 </ul>
             </nav>
         </header>
 
         <main>
-            <section class="saldo-principal">
-                <h2>Saldo Atual</h2>
-                <div class="saldo-valor">R$ {{ saldo|float|round(2) }}</div>
-            </section>
+            <section class="graficos-page">
+                <h2>Gráficos Financeiros</h2>
 
-            <section class="acoes-principais">
-                <h2>Ações Rápidas</h2>
-                <div class="botoes-principais">
-                    <a href="{{ url_for('adicionar_receita') }}" class="botao receita">Adicionar Receita</a>
-                    <a href="{{ url_for('adicionar_despesa') }}" class="botao despesa">Adicionar Despesa</a>
-                    <a href="{{ url_for('gerar_graficos') }}" class="botao graficos">Ver Gráficos</a>
-                </div>
-            </section>
+                <form method="GET" action="{{ url_for('gerar_graficos') }}" class="filtros-graficos">
+                    <div class="form-group">
+                        <label for="mes">Mês (1-12):</label>
+                        <input type="number" min="1" max="12" id="mes" name="mes"
+                               value="{{ request.args.get('mes', '') }}" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="ano">Ano:</label>
+                        <input type="number" min="1900" max="2100" id="ano" name="ano"
+                               value="{{ request.args.get('ano', '') }}" class="form-control">
+                    </div>
+                    <button type="submit" class="botao graficos">Filtrar</button>
+                </form>
 
-            <section class="ultimas-transacoes">
-                <h2>Últimas Transações</h2>
-                <div class="transacoes">
-                    {% if transacoes %}
-                        {% for transacao in transacoes %}
-                            <div class="transacao {{ transacao.tipo }}">
-                                <span>{{ transacao.sinal }} R$ {{ transacao.valor|float|round(2) }}</span>
-                                <small>{{ transacao.descricao }} ({{ transacao.data }})</small>
-                            </div>
-                        {% endfor %}
+                <div class="grafico-container">
+                    {% if grafico_receitas %}
+                        <figure class="grafico-item">
+                            <img class="grafico" src="data:image/png;base64,{{ grafico_receitas }}"
+                                 alt="Gráfico de distribuição de receitas por categoria">
+                            <figcaption>Distribuição de receitas por categoria</figcaption>
+                        </figure>
                     {% else %}
-                        <p>Nenhuma transação registrada ainda.</p>
+                        <p>Nenhuma receita encontrada para o período selecionado.</p>
+                    {% endif %}
+
+                    {% if grafico_despesas %}
+                        <figure class="grafico-item">
+                            <img class="grafico" src="data:image/png;base64,{{ grafico_despesas }}"
+                                 alt="Gráfico de distribuição de despesas por categoria">
+                            <figcaption>Distribuição de despesas por categoria</figcaption>
+                        </figure>
+                    {% else %}
+                        <p>Nenhuma despesa encontrada para o período selecionado.</p>
+                    {% endif %}
+
+                    {% if grafico_saldo %}
+                        <figure class="grafico-item">
+                            <img class="grafico" src="data:image/png;base64,{{ grafico_saldo }}"
+                                 alt="Gráfico de evolução do saldo mensal">
+                            <figcaption>Evolução do saldo mensal</figcaption>
+                        </figure>
+                    {% else %}
+                        <p>Nenhuma transação encontrada para o período selecionado.</p>
                     {% endif %}
                 </div>
             </section>
