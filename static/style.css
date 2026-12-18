@@ -124,3 +124,47 @@
   button {
     cursor: pointer;
   }
+.screen-1 h1 {
+    margin: 0 0 0.5em;
+    color: var(--secondary-color);
+    text-align: center;
+}
+
+.screen-1 p {
+    margin: 0 0 1em;
+    color: hsl(0deg 0% 30%);
+    text-align: center;
+}
+
+.screen-1 label {
+    font-weight: 600;
+    font-size: 0.9em;
+    color: hsl(0deg 0% 30%);
+}
+
+.screen-1 input {
+    padding: 0.5em 0;
+    font-size: 1em;
+    background: transparent;
+}
+
+.screen-1 .email,
+.screen-1 .password {
+    margin-bottom: 1em;
+}
+
+.screen-1 .erro {
+    color: #b71c1c;
+    background: #ffebee;
+    border: 1px solid #ef9a9a;
+    border-radius: 10px;
+    padding: 0.8em;
+    font-weight: 600;
+}
+
+.screen-1 a:focus-visible,
+.screen-1 button:focus-visible,
+.screen-1 input:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 2px;
+}

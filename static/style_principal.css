@@ -231,3 +231,42 @@ footer {
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
+.erro {
+    color: #b71c1c;
+    background-color: #ffebee;
+    border: 1px solid #ef9a9a;
+    border-radius: 5px;
+    padding: 0.8em 1em;
+    font-weight: 600;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #1976d2;
+    outline-offset: 2px;
+}
+
+.filtros-graficos {
+    display: flex;
+    gap: 1em;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    margin-bottom: 1.5em;
+}
+
+.filtros-graficos .form-group {
+    flex: 1 1 140px;
+}
+
+.grafico-item {
+    margin: 0;
+    text-align: center;
+}
+
+.grafico-item figcaption {
+    margin-top: 0.5em;
+    color: #546e7a;
+}
